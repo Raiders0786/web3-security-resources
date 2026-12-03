@@ -1343,3 +1343,17 @@
   ecosystem: [investigations, incident_response]
   evidence_type: curated_reference
   notes: Existing curated entry; verify source context, maintenance, and fit before operational reliance.
+- title: How to read a smart-contract audit report (DeFi Due Diligence)
+  url: https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/
+  category: reports
+  track: auditor,protocol
+  level: use_in_real_audits
+  free_or_paid: free
+  last_verified: 2026-11-30
+  why_it_matters: Walkthrough of reading an audit report from scope and commit hashes to finding status, ending with a check that the audited commit matches the deployed bytecode.
+  status: active
+  audience: [auditors, protocol_teams]
+  stage: [learning, audit_readiness]
+  ecosystem: [auditor]
+  evidence_type: best_practice_guide
+  notes: Contributed entry; independent guide, not a report archive.

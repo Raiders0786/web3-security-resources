@@ -43,3 +43,5 @@ For each finding, extract:
 - why tests missed it
 - fix pattern
 - monitoring rule that would detect exploitation
+
+For a walkthrough that follows a similar reading order: [How to read a smart-contract audit report](https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/) (DeFi Due Diligence, last verified 30 November 2026) covers scope and commit hashes, review effort, severity scales and finding status, and ends with checking that the audited commit matches the deployed bytecode.
