@@ -92,4 +92,5 @@ description: Tools page in the Web3 Security Resources 2026 hub.
 | [GoPlus](https://gopluslabs.io/) | Use in real audits | Token, address, and transaction risk APIs. |
 | [Socket](https://socket.dev/) | Use in real audits | Supply-chain risk for JavaScript packages. |
 | [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Use in real audits | Open-source dependency health checks. |
+| [Scavenger Security Labs](https://api.leanupjs.org/docs) | Watchlist | Pay-per-call x402 Base USDC API and Streamable HTTP MCP endpoint for Solana SPL rug-pull and EVM bytecode/EIP-3009 hook checks (sends target addresses to external API). |
 | [VANTAGE by DigiBastion](https://vantage.digibastion.com/) | Watchlist | External domain, DNS, frontend, phishing, and Web3 trust-risk monitoring. |

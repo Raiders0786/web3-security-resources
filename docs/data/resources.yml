@@ -1343,3 +1343,17 @@
   ecosystem: [investigations, incident_response]
   evidence_type: curated_reference
   notes: Existing curated entry; verify source context, maintenance, and fit before operational reliance.
+- title: Scavenger Security Labs
+  url: https://api.leanupjs.org/docs
+  category: user_protection
+  track: full_stack
+  level: watchlist
+  free_or_paid: paid
+  last_verified: 2026-12-08
+  why_it_matters: Pay-per-call x402 Base USDC API and Streamable HTTP MCP endpoint for automated Solana SPL rug-pull and EVM EIP-3009/bytecode hook risk checks.
+  status: active
+  audience: [auditors, protocol_teams]
+  stage: [audit_readiness, monitoring]
+  ecosystem: [solana, evm]
+  evidence_type: tool_documentation
+  notes: Pay-per-call hosted service ($0.02 EVM hook check, $0.05 Solana rug check in Base USDC via x402 v2); callers submit target contract/mint addresses to the external API and should verify findings independently.
