@@ -18,7 +18,7 @@ confirms exploitability.
 | Resource | Tier | Best use |
 | --- | --- | --- |
 | [Slither](https://github.com/crytic/slither) | Use in real audits | Solidity static analysis, inheritance graphs, printers, and custom detectors. |
-| [Aderyn](https://github.com/Cyfrin/aderyn) | Use in real audits | Auditor-friendly reports and Solidity issue triage. |
+| [Aderyn](https://github.com/Cyfrin/aderyn) | Use in real audits | Retired by Cyfrin; repository archived on 2026-11-17. Historical reference only. |
 | [Semgrep](https://semgrep.dev/) | Use in real audits | Custom rules for Solidity, TypeScript, APIs, CI, and offchain code. |
 | [Solhint](https://github.com/protofire/solhint) | Use in real audits | Solidity linting and lightweight policy checks. |
 | [Mythril](https://github.com/ConsenSysDiligence/mythril) | Situational / advanced | Bytecode-level symbolic analysis and bug hunting. |

@@ -22,7 +22,7 @@ description: Tools page in the Web3 Security Resources 2026 hub.
 | Tool | Tier | Use |
 | --- | --- | --- |
 | [Slither](https://github.com/crytic/slither) | Use in real audits | Static analysis, printers, inheritance, and call graph views. |
-| [Aderyn](https://github.com/Cyfrin/aderyn) | Use in real audits | Solidity static analysis with report output. |
+| [Aderyn](https://github.com/Cyfrin/aderyn) | Use in real audits | Retired by Cyfrin; repository archived on 2026-11-17. Historical reference only. |
 | [Mythril](https://github.com/ConsenSysDiligence/mythril) | Situational / advanced | Symbolic analysis for EVM bytecode. |
 | [Manticore](https://github.com/trailofbits/manticore) | Situational / advanced | Symbolic execution platform. |
 | [Semgrep](https://semgrep.dev/) | Use in real audits | Custom source-code rules for frontends, APIs, and Solidity patterns. |

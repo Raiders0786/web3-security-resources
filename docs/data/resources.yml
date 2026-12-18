@@ -453,14 +453,14 @@
   track: evm
   level: use_in_real_audits
   free_or_paid: free
-  last_verified: 2026-05-25
+  last_verified: 2026-12-18
   why_it_matters: Auditor-friendly Solidity static analysis and report generation.
-  status: active
+  status: retired
   audience: [auditors, protocol_teams]
   stage: [learning, audit_readiness]
   ecosystem: [evm]
   evidence_type: curated_reference
-  notes: Existing curated entry; verify source context, maintenance, and fit before operational reliance.
+  notes: Retired by Cyfrin and archived on 2026-11-17; the README says it is no longer maintained and has no supported install path. Historical reference only.
 - title: Echidna
   url: https://github.com/crytic/echidna
   category: tools
