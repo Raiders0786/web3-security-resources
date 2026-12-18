@@ -11,7 +11,7 @@ security reviewers working on EVM protocols.
 ## Outcomes
 
 - Review access control, accounting, oracle, upgradeability, governance, and liquidation flows.
-- Use Foundry, Slither, Aderyn, Echidna, Medusa, Halmos, and debuggers effectively.
+- Use Foundry, Slither, Echidna, Medusa, Halmos, and debuggers effectively.
 - Write minimal PoCs and invariant tests that prove impact.
 - Communicate findings with root cause, exploit path, impact, and fix guidance.
 
@@ -25,7 +25,7 @@ to stay relevant as tool-assisted review becomes normal.
 | Stage | Focus | Proof of work |
 | --- | --- | --- |
 | Fundamentals | Solidity, EVM calls, storage, events, gas, ERC standards | Explain five common storage/call bugs and reproduce one. |
-| Tooling | Foundry, Slither, Aderyn, Echidna, Halmos, Tenderly | Run a baseline tool pass and triage false positives. |
+| Tooling | Foundry, Slither, Echidna, Halmos, Tenderly | Run a baseline tool pass and triage false positives. |
 | DeFi primitives | AMMs, lending, staking, vaults, bridges, oracles | Build threat models for three protocol types. |
 | Manual review | State machines, permissions, math, external calls, upgrade paths | Produce a report on a real contest or public codebase. |
 | Advanced testing | Stateful fuzzing, invariants, symbolic execution, differential tests | Add invariants that catch a known exploit class. |
@@ -46,7 +46,7 @@ to stay relevant as tool-assisted review becomes normal.
 | Tool or reference | Use |
 | --- | --- |
 | [Slither](https://github.com/crytic/slither) | Static analysis, inheritance graphs, printers, and quick bug triage. |
-| [Aderyn](https://github.com/Cyfrin/aderyn) | Static analysis with auditor-friendly reporting. |
+| [Aderyn](https://github.com/Cyfrin/aderyn) | Retired by Cyfrin; repository archived on 2026-11-17. Historical reference only. |
 | [Echidna](https://github.com/crytic/echidna) | Property-based fuzzing for Solidity systems. |
 | [Medusa](https://github.com/crytic/medusa) | High-performance fuzzing for complex EVM targets. |
 | [Halmos](https://github.com/a16z/halmos) | Symbolic testing for Foundry tests. |

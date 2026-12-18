@@ -28,7 +28,7 @@ practical security value, maintenance, accessibility, and reputation.
 | Resource | Category | Track | Note |
 | --- | --- | --- | --- |
 | [Slither](https://github.com/crytic/slither) | Static analysis | EVM | Fast bug triage, inheritance graphs, and printers. |
-| [Aderyn](https://github.com/Cyfrin/aderyn) | Static analysis | EVM | Auditor-oriented static analysis and reports. |
+| [Aderyn](https://github.com/Cyfrin/aderyn) | Static analysis | EVM | Retired by Cyfrin; repository archived on 2026-11-17. Historical reference only. |
 | [Echidna](https://github.com/crytic/echidna) | Fuzzing | EVM | Property-based fuzzing. |
 | [Medusa](https://github.com/crytic/medusa) | Fuzzing | EVM | High-performance stateful fuzzing. |
 | [Halmos](https://github.com/a16z/halmos) | Symbolic testing | EVM | Symbolic execution for Foundry tests. |
