@@ -66,6 +66,7 @@ description: Tools page in the Web3 Security Resources 2026 hub.
 | [Pashov Skills](https://github.com/pashov/skills) | Use in real audits | Solidity auditor and x-ray skills for AI-assisted review. |
 | [Octane Security](https://www.octane.security/) | Paid / certification | Commercial AI security tool to evaluate with normal vendor diligence. |
 | [Nethermind AuditAgent](https://auditagent.nethermind.io/) | Watchlist | Nethermind-backed AI audit agent; verify outputs manually. |
+| [QuillShield](https://shield.quillaudits.com/) | Watchlist | QuillAudits-backed paid AI auditor for Solidity, with proofs of concept and pull request checks; verify outputs manually. |
 | [TestMachine EVMbench](https://testmachine.ai/evmbench/) | Watchlist | Benchmark context for AI EVM exploit reasoning. |
 | [Paradigm EVMbench](https://www.paradigm.xyz/2026/02/evmbench) | Watchlist | Research framing for EVM exploit-generation benchmarks. |
 | [Re-Evaluating EVMBench](https://arxiv.org/abs/2603.10795) | Watchlist | Cautionary paper for interpreting benchmark claims. |
