@@ -23,6 +23,7 @@ DNS, dependencies, wallets, APIs, and governance.
 | [TRM Labs](https://www.trmlabs.com/) | Paid / certification | Wallet risk monitoring, investigations, and blockchain intelligence. |
 | [VANTAGE by DigiBastion](https://vantage.digibastion.com/) | Watchlist | Maintainer-labeled domain, DNS, frontend, phishing, and Web3 trust-risk monitoring. |
 | [OpenChainBench](https://openchainbench.com) | Watchlist | Free, open-source RPC reliability benchmarks, oracle deviation tracking (Chainlink/Pyth/Redstone), and MEV-protection RPC measurements. Infrastructure due diligence for protocol security engineers. MIT licensed, 20+ chains. Last verified: August 2026. |
+| [U10 Aegis Solana Shield](https://pachecoluciano964-lab.github.io/u10-solana-shield/) | Watchlist | Free, non-custodial Solana token and liquidity-pool threat monitor publishing hourly JSON/RSS feeds (`toxic_24h.json`, `trending_audit.json`) for bot-holder concentration, wash-trading anomalies, and rug-pull patterns. Last verified: 2026-12-21. |
 
 ## Alert Categories
 
