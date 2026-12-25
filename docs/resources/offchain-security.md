@@ -45,6 +45,7 @@ support flows, analytics, bridges, and cloud infrastructure.
 | [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Use in real audits | Dependency and repository health checks. |
 | [Sigstore](https://www.sigstore.dev/) | Situational / advanced | Artifact signing and provenance. |
 | [SLSA](https://slsa.dev/) | Situational / advanced | Supply-chain integrity maturity model. |
+| [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) | Watchlist | Zero-dependency Go 1.27 benchmark and audit harness for NIST FIPS 203/204 post-quantum signing, key-committing AES-256-GCM, HTTP 402 agent mandates, and TLA+ protocol verification. MIT licensed, free and open source. Last verified: 2026-12-25. |
 
 ## Web3-Specific Checks
 
